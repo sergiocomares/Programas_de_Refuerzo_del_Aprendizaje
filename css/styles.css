@@ -1,0 +1,239 @@
+:root {
+  --bg: #f7f4ef;
+  --panel: #fffdf9;
+  --text: #1f1a16;
+  --muted: #6f6459;
+  --line: #d8cdc0;
+  --accent: #c14f2b;
+  --accent-2: #0f766e;
+  --radius: 18px;
+  --shadow: 0 18px 45px -28px rgba(31, 26, 22, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI Variable", "Bahnschrift", "Trebuchet MS", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(193, 79, 43, 0.1), transparent 36%),
+    radial-gradient(circle at 85% 80%, rgba(15, 118, 110, 0.14), transparent 42%),
+    var(--bg);
+}
+
+.container {
+  width: min(1400px, 92vw);
+  margin: 0 auto;
+}
+
+.bg-shape {
+  position: fixed;
+  border-radius: 999px;
+  filter: blur(2px);
+  z-index: -1;
+}
+
+.bg-shape-a {
+  width: 280px;
+  height: 280px;
+  top: -70px;
+  right: -90px;
+  background: linear-gradient(120deg, #f0c39b, #f6dfb9);
+  opacity: 0.55;
+}
+
+.bg-shape-b {
+  width: 260px;
+  height: 260px;
+  bottom: -90px;
+  left: -70px;
+  background: linear-gradient(120deg, #9ad7d0, #b4ebe1);
+  opacity: 0.55;
+}
+
+.page-header {
+  padding: 2.4rem 0 1.5rem;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  letter-spacing: 0.02em;
+}
+
+.page-header p {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 1.4rem;
+  padding-bottom: 2rem;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1rem;
+}
+
+.card-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 0.7rem;
+}
+
+.card-title-row h2,
+.card-title-row h3 {
+  margin: 0;
+}
+
+.field-group {
+  margin-bottom: 1rem;
+}
+
+label,
+.field-label {
+  display: block;
+  margin: 0 0 0.45rem;
+  font-weight: 600;
+}
+
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+}
+
+select {
+  padding: 0.65rem 0.75rem;
+}
+
+textarea {
+  padding: 0.75rem;
+  resize: vertical;
+  line-height: 1.45;
+  min-height: 140px;
+}
+
+.chip-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.5rem;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.5rem 0.7rem;
+  background: #fff;
+  font-size: 0.95rem;
+}
+
+.actions-row,
+.outputs-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.outputs {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+
+.output-card {
+  animation: reveal 450ms ease both;
+}
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn {
+  border: 1px solid transparent;
+  border-radius: 11px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.65rem 1rem;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  color: #fff;
+  background: linear-gradient(120deg, #d05f3a, #ba4725);
+  box-shadow: 0 8px 14px -10px rgba(186, 71, 37, 0.8);
+}
+
+.btn-secondary {
+  color: #fff;
+  background: linear-gradient(120deg, #178d83, #0f766e);
+  box-shadow: 0 8px 14px -10px rgba(15, 118, 110, 0.85);
+}
+
+.btn-copy {
+  border-color: var(--line);
+  background: #faf7f2;
+}
+
+.toast {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  padding: 0.7rem 0.9rem;
+  background: #1f1a16;
+  color: #fff;
+  border-radius: 10px;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.toast.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 1050px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

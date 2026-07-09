@@ -1,0 +1,56 @@
+﻿{
+    "profiles":  [
+                     {
+                         "id":  "no-promociona",
+                         "label":  "No promociona"
+                     },
+                     {
+                         "id":  "pendientes",
+                         "label":  "Tiene pendientes"
+                     },
+                     {
+                         "id":  "no-aprueba-trimestre-anterior",
+                         "label":  "No aprueba trimestre anterior"
+                     },
+                     {
+                         "id":  "tdah",
+                         "label":  "TDAH"
+                     },
+                     {
+                         "id":  "dislexia",
+                         "label":  "DISLEXIA"
+                     },
+                     {
+                         "id":  "disortografia",
+                         "label":  "DISORTOGRAFÍA"
+                     },
+                     {
+                         "id":  "discalculia",
+                         "label":  "DISCALCULIA"
+                     },
+                     {
+                         "id":  "disgrafia",
+                         "label":  "DISGRAFÍA"
+                     },
+                     {
+                         "id":  "tea",
+                         "label":  "TEA"
+                     },
+                     {
+                         "id":  "tel",
+                         "label":  "TEL"
+                     },
+                     {
+                         "id":  "disc-int-leve",
+                         "label":  "DISC INT LEVE"
+                     },
+                     {
+                         "id":  "int-limite",
+                         "label":  "INT LÍMITE"
+                     },
+                     {
+                         "id":  "alt-cap",
+                         "label":  "ALT CAP"
+                     }
+                 ]
+}

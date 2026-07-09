@@ -1,0 +1,526 @@
+﻿[
+    {
+        "id":  "no-promociona",
+        "name":  "NO PROMOCIONA",
+        "measures":  {
+                         "actividades":  [
+                                             "Atención individualizada por parte del profesorado en momentos clave.",
+                                             "Actividades adaptadas al nivel real de competencia curricular del alumno/a.",
+                                             "Tareas graduadas en dificultad para facilitar la progresión.",
+                                             "Actividades prácticas y manipulativas para favorecer la comprensión.",
+                                             "Uso de rutinas y estrategias metacognitivas (autoevaluación, coevaluación).",
+                                             "Refuerzo positivo del esfuerzo y la constancia, más allá del resultado final.",
+                                             "Actividades de refuerzo y ampliación según necesidades identificadas."
+                                         ],
+                         "acceso":  [
+                                        "Explicaciones claras, estructuradas y adaptadas al ritmo del alumno.",
+                                        "Instrucciones orales y escritas, numeradas y con ejemplos ilustrativos.",
+                                        "Uso de esquemas, mapas visuales, resúmenes y organizadores gráficos.",
+                                        "Recursos digitales de repaso: plataformas, apps, webs educativas.",
+                                        "Fichas impresas con actividades esenciales adaptadas.",
+                                        "Glosarios con vocabulario específico de la materia.",
+                                        "Tutorías individualizadas o espacios de dudas en entorno digital o presencial."
+                                    ],
+                         "recursos":  [
+                                          "Libro de texto como base, utilizando solo los contenidos adecuados o esenciales.",
+                                          "Material manipulativo, apoyos visuales o auditivos según necesidades.",
+                                          "Vídeos explicativos, aplicaciones interactivas, juegos educativos.",
+                                          "Fichas de refuerzo y ampliación personalizadas.",
+                                          "Cuadernos digitales interactivos o presentaciones multimedia.",
+                                          "Lecturas adaptadas al nivel lector y de comprensión del alumno.",
+                                          "Herramientas TIC como Kahoot, Quizizz, Wordwall u otras similares."
+                                      ],
+                         "agrupamientos":  [
+                                               "Ubicación cercana al profesorado para favorecer el seguimiento.",
+                                               "Trabajo cooperativo en pequeños grupos homogéneos o heterogéneos.",
+                                               "Trabajo en pareja con compañero/a de apoyo.",
+                                               "Momentos de trabajo individual para fomentar la autonomía.",
+                                               "Flexibilidad en los tiempos de realización de tareas (ampliación de plazos).",
+                                               "Uso de espacios alternativos: biblioteca, aula TIC, rincón de estudio, etc.",
+                                               "Pausas estratégicas planificadas en actividades largas para evitar fatiga."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluación continua, con seguimiento del progreso individual.",
+                                            "Adaptación de pruebas: ampliación de tiempo, formatos más accesibles, apoyos visuales o verbales.",
+                                            "Fragmentación de pruebas largas en partes más manejables.",
+                                            "Rúbricas sencillas y transparentes como guía de evaluación.",
+                                            "Valoración del esfuerzo, la actitud, la mejora individual, además del resultado académico.",
+                                            "Pruebas orales o prácticas cuando sean más adecuadas al perfil del alumno.",
+                                            "Feedback frecuente, inmediato, positivo y constructivo."
+                                        ]
+                     }
+    },
+    {
+        "id":  "tdah",
+        "name":  "TDAH",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades cortas, variadas y con objetivos claros.",
+                                             "Dividir tareas largas en partes pequeñas y guiadas.",
+                                             "Uso de instrucciones paso a paso, con comprobación de comprensión.",
+                                             "Inclusión de actividades manipulativas, visuales y lúdicas.",
+                                             "Permitir actividades que impliquen movimiento o cambios de actividad.",
+                                             "Establecer rutinas estables y predecibles.",
+                                             "Propuesta de tareas significativas y motivadoras."
+                                         ],
+                         "acceso":  [
+                                        "Explicaciones claras, breves y visuales.",
+                                        "Uso de pictogramas, esquemas, colores o apoyos visuales.",
+                                        "Repetición calmada de instrucciones con revisión.",
+                                        "Apuntes escritos en pizarra y agenda.",
+                                        "Recordatorios visuales o auditivos sobre tiempos y tareas.",
+                                        "Espacios para resolver dudas con apoyos digitales o presenciales."
+                                    ],
+                         "recursos":  [
+                                          "Fichas llamativas, actividades TIC interactivas.",
+                                          "Material manipulativo (bloques, relojes visuales, tarjetas).",
+                                          "Mapas mentales, esquemas y resumen visual.",
+                                          "Aplicaciones educativas con refuerzo inmediato.",
+                                          "Juegos de repaso que premien la participación.",
+                                          "Cuadernos de actividades adaptadas y atractivas."
+                                      ],
+                         "agrupamientos":  [
+                                               "Ubicación en aula alejada de focos de distracción.",
+                                               "Trabajo individual combinado con pequeños grupos.",
+                                               "Flexibilidad en tiempos de tareas y evaluaciones.",
+                                               "Pausas breves planificadas entre actividades.",
+                                               "Refuerzo positivo inmediato (elogios, puntos, recompensas).",
+                                               "Acompañamiento de un compañero ayudante o rotativo."
+                                           ],
+                         "evaluacion":  [
+                                            "Adaptar pruebas escritas: menos preguntas, enunciados más simples.",
+                                            "Permitir evaluaciones orales o apoyadas visualmente.",
+                                            "Dividir evaluaciones en secciones más cortas.",
+                                            "Uso de ejemplos antes de realizar actividades.",
+                                            "Valorar comprensión, esfuerzo y progreso individual.",
+                                            "Uso de preguntas cerradas (tipo test, verdadero/falso).",
+                                            "Feedback inmediato, positivo y orientado a la mejora."
+                                        ]
+                     }
+    },
+    {
+        "id":  "dislexia",
+        "name":  "DISLEXIA",
+        "measures":  {
+                         "actividades":  [
+                                             "Uso de textos cortos con frases sencillas y bien estructuradas.",
+                                             "Actividades orales, visuales y manipulativas, no solo escritas.",
+                                             "Esquemas, dibujos y ejemplos visuales para apoyar la comprensión.",
+                                             "Mayor tiempo para copiar, leer o escribir.",
+                                             "División del trabajo en partes breves y manejables.",
+                                             "Repetición y repaso mediante actividades variadas y significativas."
+                                         ],
+                         "acceso":  [
+                                        "Uso de tipografías claras (Arial, Verdana) y tamaño grande.",
+                                        "Instrucciones breves, numeradas y con ejemplos.",
+                                        "Colores o negrita para destacar lo importante.",
+                                        "Apoyo de imágenes, pictogramas o esquemas.",
+                                        "Uso de audiolibros, lectura en voz alta o software de texto a voz."
+                                    ],
+                         "recursos":  [
+                                          "Fichas con resúmenes, ejemplos y esquemas visuales.",
+                                          "Aplicaciones y plataformas con lectura en voz alta.",
+                                          "Plantillas o reglas de color para facilitar la lectura.",
+                                          "Textos adaptados al nivel lector del alumno/a.",
+                                          "Materiales multisensoriales: auditivos, visuales y kinestésicos."
+                                      ],
+                         "agrupamientos":  [
+                                               "Ubicación próxima a la pizarra y al docente.",
+                                               "Trabajo en pareja con compañero de apoyo.",
+                                               "Actividades en pequeño grupo para facilitar la interacción.",
+                                               "Tiempo adicional en tareas y exámenes.",
+                                               "Pausas planificadas en tareas largas de lectura o escritura."
+                                           ],
+                         "evaluacion":  [
+                                            "Preguntas cortas, claras y bien estructuradas.",
+                                            "Valoración de la comprensión y el contenido, más que la ortografía.",
+                                            "Posibilidad de responder oralmente o con apoyos visuales.",
+                                            "Evaluaciones fragmentadas o por partes.",
+                                            "Rúbricas adaptadas y comprensibles para el alumno/a.",
+                                            "Feedback positivo y centrado en los avances individuales."
+                                        ]
+                     }
+    },
+    {
+        "id":  "disortografia",
+        "name":  "DISORTOGRAFÍA",
+        "measures":  {
+                         "actividades":  [
+                                             "Ejercicios de copia y dictados cortos con corrección inmediata.",
+                                             "Listas de palabras frecuentes y reglas ortográficas.",
+                                             "Escritura guiada con frases modelo o esquemas.",
+                                             "Actividades centradas en el contenido, no solo en la corrección ortográfica.",
+                                             "Uso de palabras con imágenes para apoyar la memoria visual.",
+                                             "Trabajos que refuercen la conciencia fonológica y visual."
+                                         ],
+                         "acceso":  [
+                                        "Textos claros, sin exceso de información y con letra legible.",
+                                        "Instrucciones simples, orales y escritas, con ejemplos.",
+                                        "Subrayado o color para destacar palabras clave.",
+                                        "Lectura en voz alta de consignas y ejemplos.",
+                                        "Repetición de reglas con apoyo visual y auditivo."
+                                    ],
+                         "recursos":  [
+                                          "Fichas de repaso ortográfico con colores y ejemplos.",
+                                          "Cuadernos adaptados y graduados en dificultad.",
+                                          "Plantillas de autocorrección.",
+                                          "Juegos digitales y aplicaciones de ortografía.",
+                                          "Uso de correctores ortográficos como apoyo (no sustituto).",
+                                          "Carteles visuales con reglas y ejemplos frecuentes."
+                                      ],
+                         "agrupamientos":  [
+                                               "Tiempo extra para tareas de escritura.",
+                                               "Trabajo en pareja para revisión conjunta de textos.",
+                                               "Lectura compartida en voz alta para reforzar escritura.",
+                                               "Pausas cortas en tareas de redacción.",
+                                               "Agrupamientos flexibles según nivel de dificultad de la tarea."
+                                           ],
+                         "evaluacion":  [
+                                            "Valorar ideas y contenido por encima de la ortografía.",
+                                            "Reducir el peso de los errores ortográficos en la calificación.",
+                                            "Permitir respuestas orales o con apoyo digital.",
+                                            "Usar preguntas claras y con poco texto a redactar.",
+                                            "Rúbricas con énfasis en comprensión y estructura.",
+                                            "Feedback individualizado y centrado en el progreso."
+                                        ]
+                     }
+    },
+    {
+        "id":  "discalculia",
+        "name":  "DISCALCULIA",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades manipulativas (regletas, ábacos, cubos, etc.).",
+                                             "Juegos matemáticos para reforzar cálculo mental básico.",
+                                             "Ejercicios graduados en dificultad, comenzando por lo simple.",
+                                             "Actividades cortas y variadas para mantener la atención.",
+                                             "Aplicación de contenidos a contextos reales (compras, horarios, medidas).",
+                                             "Repetición de rutinas numéricas con apoyo visual y auditivo."
+                                         ],
+                         "acceso":  [
+                                        "Explicaciones paso a paso y con lenguaje claro.",
+                                        "Uso de ejemplos concretos antes de lo abstracto.",
+                                        "Instrucciones numeradas y breves.",
+                                        "Esquemas visuales y código de colores para los pasos de resolución.",
+                                        "Revisión frecuente de la comprensión durante las actividades."
+                                    ],
+                         "recursos":  [
+                                          "Material manipulativo (bloques base 10, regletas, ábacos).",
+                                          "Fichas visuales con ejemplos resueltos.",
+                                          "Aplicaciones interactivas para practicar cálculo y lógica.",
+                                          "Cuadernos de refuerzo con ejercicios básicos y progresivos.",
+                                          "Videos explicativos breves y visuales.",
+                                          "Juegos digitales que refuercen la memoria numérica."
+                                      ],
+                         "agrupamientos":  [
+                                               "Ubicación cercana al docente para seguimiento individual.",
+                                               "Trabajo individual con momentos de repaso en pareja.",
+                                               "Tiempo adicional para realizar tareas o pruebas.",
+                                               "Pausas planificadas en actividades largas.",
+                                               "Uso de espacios alternativos como aula TIC o biblioteca."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluación adaptada a su nivel de competencia.",
+                                            "Pruebas simplificadas: menos ejercicios, enunciados más claros.",
+                                            "Uso de calculadora básica o tablas de multiplicar.",
+                                            "Valoración del proceso de resolución y razonamiento.",
+                                            "Posibilidad de evaluaciones orales o manipulativas.",
+                                            "Feedback inmediato y centrado en los avances."
+                                        ]
+                     }
+    },
+    {
+        "id":  "disgrafia",
+        "name":  "DISGRAFÍA",
+        "measures":  {
+                         "actividades":  [
+                                             "Proporcionar modelos paso a paso para tareas escritas.",
+                                             "Fraccionar las tareas de escritura en pasos concretos.",
+                                             "Permitir alternativas a la escritura manual (oral, digital).",
+                                             "Actividades con menor carga escrita y más centradas en el contenido.",
+                                             "Ofrecer tareas con pautas claras, plazos extendidos y seguimiento."
+                                         ],
+                         "acceso":  [
+                                        "Entregar copias impresas de apuntes o resúmenes.",
+                                        "Uso de papel pautado, cuadriculado o de colores adaptado al trazo.",
+                                        "Instrucciones claras, orales y escritas, con ejemplos.",
+                                        "Proporcionar los datos del encabezado ya escritos en las tareas (fecha, nombre, título).",
+                                        "Permitir grabar explicaciones o uso de dispositivos digitales."
+                                    ],
+                         "recursos":  [
+                                          "Sujetadores de lápiz, bolígrafos adaptados, herramientas de escritura variadas.",
+                                          "Papel con líneas marcadas o adaptado para mejorar la escritura.",
+                                          "Software de dictado por voz o texto predictivo.",
+                                          "Muestras de trabajos completos como modelo.",
+                                          "Plantillas para autocorrección o revisión estructurada."
+                                      ],
+                         "agrupamientos":  [
+                                               "Tiempo adicional para realizar tareas escritas o exámenes.",
+                                               "Espacio tranquilo para favorecer la concentración y escritura.",
+                                               "Trabajo individual o en pequeño grupo con adaptaciones.",
+                                               "Flexibilidad en la entrega de tareas y ejercicios escritos."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluar conocimientos sin centrarse en la grafía o ortografía.",
+                                            "Usar formatos adaptados: completar, marcar, verdadero/falso.",
+                                            "Permitir respuestas orales o mediante dispositivos digitales.",
+                                            "Valorar el contenido, ideas y estructura más que la caligrafía.",
+                                            "Ofrecer feedback positivo y motivador.",
+                                            "Flexibilizar tiempos y lugar de realización de pruebas."
+                                        ]
+                     }
+    },
+    {
+        "id":  "tea",
+        "name":  "TEA",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades estructuradas y predecibles con inicio y fin claro.",
+                                             "Tareas cortas, secuenciadas y con instrucciones paso a paso.",
+                                             "Inclusión de intereses del alumno para motivar el aprendizaje.",
+                                             "Reducción de carga escrita, priorizando lo esencial.",
+                                             "Actividades que promuevan habilidades sociales de forma guiada."
+                                         ],
+                         "acceso":  [
+                                        "Uso de apoyos visuales: pictogramas, esquemas, imágenes.",
+                                        "Agenda visual para anticipar tareas y horarios.",
+                                        "Normas sociales y de aula explicitadas con apoyo visual.",
+                                        "Explicaciones con lenguaje claro, sin dobles sentidos ni ironías.",
+                                        "Repetición calmada de consignas y comprobación de comprensión."
+                                    ],
+                         "recursos":  [
+                                          "Material manipulativo, visual y digital adaptado.",
+                                          "Videos, dibujos, juegos estructurados y apps educativas.",
+                                          "Documentos con esquemas o instrucciones visuales.",
+                                          "Cuadernos adaptados al estilo de aprendizaje del alumno.",
+                                          "Sistemas alternativos de comunicación si son necesarios (PECS, pictogramas)."
+                                      ],
+                         "agrupamientos":  [
+                                               "Ubicación en aula que minimice distracciones.",
+                                               "Trabajo individual y en pequeños grupos estructurados.",
+                                               "Asignación de compañero/a ayudante para la inclusión social.",
+                                               "Anticipación de cambios (aula, horario, profesorado).",
+                                               "Pausas programadas y entornos tranquilos para regularse.",
+                                               "Supervisión en recreos para prevenir situaciones de aislamiento o conflicto."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluaciones adaptadas: preguntas concretas, test, esquemas.",
+                                            "Posibilidad de evaluación oral o con apoyo visual.",
+                                            "Valoración del esfuerzo, comprensión y participación.",
+                                            "Tiempo extra y fragmentación de pruebas.",
+                                            "Feedback claro, predecible y constructivo.",
+                                            "Observación sistemática y registros diarios como complemento a exámenes."
+                                        ]
+                     }
+    },
+    {
+        "id":  "tel",
+        "name":  "TEL",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades con carga verbal reducida y apoyadas en lo visual.",
+                                             "Tareas orales estructuradas y breves, con repeticiones si es necesario.",
+                                             "Actividades que trabajen vocabulario básico y funcional.",
+                                             "Ejercicios de descripción, secuenciación y categorías semánticas.",
+                                             "Juegos de lenguaje y tareas de expresión adaptadas."
+                                         ],
+                         "acceso":  [
+                                        "Uso de pictogramas, imágenes, esquemas y apoyos visuales.",
+                                        "Lenguaje claro, frases cortas y estructuras sencillas.",
+                                        "Instrucciones apoyadas con gestos o demostraciones.",
+                                        "Repetición de consignas y tiempo extra para responder.",
+                                        "Agenda visual o secuencia de actividades en pictogramas."
+                                    ],
+                         "recursos":  [
+                                          "Material manipulativo y visual para reforzar el lenguaje.",
+                                          "Aplicaciones que trabajen vocabulario, comprensión y expresión oral.",
+                                          "Cuadernos con tareas de categorías, secuencias, adivinanzas y descripciones.",
+                                          "Cuentos adaptados y material audiovisual subtitulado.",
+                                          "Programas de comunicación aumentativa si es necesario."
+                                      ],
+                         "agrupamientos":  [
+                                               "Trabajo en pequeños grupos con modelos adecuados de lenguaje.",
+                                               "Apoyo de compañero/a colaborador que favorezca la comunicación.",
+                                               "Evitar situaciones que expongan al alumno/a a hablar en público sin preparación.",
+                                               "Flexibilidad de tiempo para realizar tareas orales y escritas.",
+                                               "Espacios con poco ruido para mejorar la comprensión verbal."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluaciones orales guiadas o apoyadas con pictogramas/imágenes.",
+                                            "Preguntas concretas y de comprensión sencilla.",
+                                            "Valoración de la evolución en vocabulario, comprensión y expresión.",
+                                            "Pruebas divididas en partes más breves y con apoyo visual.",
+                                            "Posibilidad de usar lenguaje alternativo o aumentativo.",
+                                            "Feedback claro, visual y adaptado al nivel de comprensión del alumno/a."
+                                        ]
+                     }
+    },
+    {
+        "id":  "disc-int-leve",
+        "name":  "DISC INT LEVE",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades funcionales adaptadas a su nivel cognitivo.",
+                                             "Tareas estructuradas, concretas y con apoyo visual.",
+                                             "Ejercicios de repetición, modelado e imitación.",
+                                             "Actividades que fomenten la autonomía personal y social.",
+                                             "Rutinas de aula claras y consistentes.",
+                                             "Refuerzo de las funciones ejecutivas: organización, memoria, atención."
+                                         ],
+                         "acceso":  [
+                                        "Lenguaje claro, directo y adaptado al nivel de comprensión.",
+                                        "Uso de pictogramas, imágenes y esquemas visuales.",
+                                        "Repetición frecuente de instrucciones y comprobación de comprensión.",
+                                        "Apoyos auditivos y visuales simultáneos.",
+                                        "Segmentación de las tareas y presentación por pasos."
+                                    ],
+                         "recursos":  [
+                                          "Material manipulativo, sensorial y visual.",
+                                          "Cuadernos adaptados, ejercicios de atención y memoria.",
+                                          "Recursos digitales interactivos y aplicaciones educativas.",
+                                          "Videos tutoriales y explicaciones visuales paso a paso.",
+                                          "Fichas de trabajo con pictogramas o lenguaje simplificado."
+                                      ],
+                         "agrupamientos":  [
+                                               "Entorno predecible, estructurado y seguro.",
+                                               "Ubicación cercana al docente o al referente de apoyo.",
+                                               "Trabajo en pareja o pequeño grupo con roles asignados.",
+                                               "Flexibilidad de tiempos y descansos planificados.",
+                                               "Acceso a espacios alternativos si se requiere mayor concentración."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluación adaptada al nivel competencial del alumno.",
+                                            "Pruebas fragmentadas, visuales y con consignas sencillas.",
+                                            "Uso de material de apoyo: tablas, ejemplos, pictogramas.",
+                                            "Observación directa y registro de progresos individuales.",
+                                            "Valoración del esfuerzo, participación y mejora personal.",
+                                            "Feedback inmediato, concreto y positivo."
+                                        ]
+                     }
+    },
+    {
+        "id":  "int-limite",
+        "name":  "INT LÍMITE",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades adaptadas a su nivel de competencia cognitiva.",
+                                             "Tareas simples, concretas y contextualizadas.",
+                                             "Ejercicios con apoyo visual, manipulativo o guiado.",
+                                             "Actividades que fomenten el uso de rutinas y estrategias de organización.",
+                                             "Repetición y mecanización de aprendizajes funcionales.",
+                                             "Actividades que refuercen la autoestima y el sentimiento de competencia."
+                                         ],
+                         "acceso":  [
+                                        "Lenguaje sencillo, frases cortas y vocabulario funcional.",
+                                        "Uso de esquemas, pictogramas, apoyos visuales y auditivos.",
+                                        "Instrucciones paso a paso, repetidas y verificadas.",
+                                        "Refuerzo del vocabulario específico por materias.",
+                                        "Modelado de tareas antes de la realización."
+                                    ],
+                         "recursos":  [
+                                          "Material manipulativo y multisensorial.",
+                                          "Aplicaciones educativas y herramientas TIC adaptadas.",
+                                          "Organizadores gráficos, resúmenes visuales y videos explicativos.",
+                                          "Cuadernos de refuerzo con actividades claras y pautadas.",
+                                          "Calculadora, reglas visuales, plantillas de apoyo."
+                                      ],
+                         "agrupamientos":  [
+                                               "Trabajo individual con apoyo y trabajo en pareja guiada.",
+                                               "Grupos cooperativos con funciones claras.",
+                                               "Ubicación próxima al docente o al referente de apoyo.",
+                                               "Flexibilidad temporal para las tareas y descansos planificados.",
+                                               "Espacios con baja estimulación para favorecer la concentración."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluaciones adaptadas a su nivel cognitivo y ritmo de procesamiento.",
+                                            "Pruebas fragmentadas, con enunciados simples y claros.",
+                                            "Posibilidad de usar medios alternativos (oral, manipulativo, TIC).",
+                                            "Valoración del progreso, esfuerzo y adquisición funcional de contenidos.",
+                                            "Feedback positivo y frecuente que refuerce los logros.",
+                                            "Registro de observación continua como complemento a las pruebas formales."
+                                        ]
+                     }
+    },
+    {
+        "id":  "alt-cap",
+        "name":  "ALT CAP",
+        "measures":  {
+                         "actividades":  [
+                                             "Actividades de ampliación y enriquecimiento curricular.",
+                                             "Tareas de investigación, exploración y resolución de problemas.",
+                                             "Actividades abiertas con múltiples soluciones posibles.",
+                                             "Proyectos interdisciplinares vinculados a sus intereses.",
+                                             "Retos intelectuales o creativos adaptados a su nivel de competencia.",
+                                             "Actividades voluntarias de profundización."
+                                         ],
+                         "acceso":  [
+                                        "Contenidos presentados con distintos niveles de complejidad.",
+                                        "Uso de recursos TIC y documentación ampliada.",
+                                        "Acceso libre a información para investigar según sus intereses.",
+                                        "Uso de metodologías activas: ABP, aprendizaje por descubrimiento, flipped classroom.",
+                                        "Participación en propuestas de autoaprendizaje y elección de temas."
+                                    ],
+                         "recursos":  [
+                                          "Recursos adaptados al nivel cognitivo y creativo del alumno/a.",
+                                          "Material audiovisual, interactivo y bibliografía avanzada.",
+                                          "Plataformas digitales para el autoaprendizaje.",
+                                          "Proyectos de aula, ferias científicas, concursos, etc.",
+                                          "Cuadernos de retos, enigmas o ejercicios de pensamiento lateral."
+                                      ],
+                         "agrupamientos":  [
+                                               "Grupos flexibles por intereses, habilidades o proyectos.",
+                                               "Trabajo individual con supervisión y guía del docente.",
+                                               "Participación en programas de enriquecimiento dentro y fuera del aula.",
+                                               "Uso de espacios alternativos (biblioteca, aula TIC, laboratorio).",
+                                               "Flexibilidad horaria para proyectos especiales o de profundización."
+                                           ],
+                         "evaluacion":  [
+                                            "Evaluación diferenciada basada en procesos, creatividad y originalidad.",
+                                            "Uso de rúbricas que valoren la profundidad, conexión y aplicación del conocimiento.",
+                                            "Autoevaluación y coevaluación frecuentes.",
+                                            "Portfolio de evidencias del aprendizaje.",
+                                            "Observación sistemática del pensamiento crítico y divergente.",
+                                            "Feedback formativo orientado al desarrollo personal y cognitivo."
+                                        ]
+                     }
+    },
+    {
+        "id":  "pend",
+        "name":  "PEND",
+        "measures":  {
+                         "actividades":  [
+                                             "Tareas de repaso y consolidación de contenidos esenciales del curso anterior.",
+                                             "Actividades adaptadas a los criterios de evaluación pendientes.",
+                                             "Ejercicios autocorregibles y progresivos para fomentar la autonomía.",
+                                             "Proyectos o dossieres trimestrales de seguimiento.",
+                                             "Reforzamiento de conceptos clave mediante actividades contextualizadas."
+                                         ],
+                         "acceso":  [
+                                        "Entrega de materiales de repaso: esquemas, resúmenes, presentaciones.",
+                                        "Acceso a contenidos a través de plataforma digital (Classroom, Moodle, etc.).",
+                                        "Explicaciones puntuales individuales o en pequeño grupo.",
+                                        "Calendario claro de entregas y seguimiento de tareas."
+                                    ],
+                         "recursos":  [
+                                          "Dossieres de repaso con actividades orientadas a los criterios pendientes.",
+                                          "Videos explicativos, enlaces interactivos y recursos TIC.",
+                                          "Plantillas y modelos de ejercicios tipo.",
+                                          "Cuadernos digitales o fichas adaptadas.",
+                                          "Apuntes del curso anterior y ejemplos resueltos."
+                                      ],
+                         "agrupamientos":  [
+                                               "Asignación de sesiones de refuerzo semanales.",
+                                               "Tutorización individual o en pequeño grupo para dudas.",
+                                               "Tiempo adicional para entrega de tareas o pruebas de recuperación.",
+                                               "Posibilidad de trabajo en casa con supervisión."
+                                           ],
+                         "evaluacion":  [
+                                            "Actividades evaluables en distintos formatos: cuestionarios, tareas, presentaciones.",
+                                            "Evaluación continua a lo largo del curso mediante entregas parciales.",
+                                            "Pruebas escritas y orales sobre los contenidos no superados.",
+                                            "Uso de rúbricas claras y criterios transparentes.",
+                                            "Valoración del esfuerzo, mejora y compromiso con la materia."
+                                        ]
+                     }
+    }
+]

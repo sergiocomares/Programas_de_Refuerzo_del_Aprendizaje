@@ -1,0 +1,82 @@
+{
+  "sections": [
+    {
+      "id": "actividades",
+      "intro": "Se proponen actividades adaptadas al ritmo de aprendizaje del alumnado.",
+      "closing": "Las tareas priorizan la comprensión y la autonomía progresiva."
+    },
+    {
+      "id": "acceso",
+      "intro": "Se facilitarán diferentes vías de acceso a la información para garantizar la comprensión.",
+      "closing": "Las indicaciones se revisarán de forma sistemática para asegurar su asimilación."
+    },
+    {
+      "id": "recursos",
+      "intro": "Se emplearán recursos didácticos variados y funcionales.",
+      "closing": "Los recursos se ajustarán al progreso observado en cada revisión."
+    },
+    {
+      "id": "agrupamientos",
+      "intro": "La organización del aula combinará apoyo individual, pequeño grupo y trabajo cooperativo.",
+      "closing": "La distribución de tiempos y espacios se adaptará a las necesidades detectadas."
+    },
+    {
+      "id": "evaluacion",
+      "intro": "La evaluación será continua, formativa y basada en evidencias diversas.",
+      "closing": "Se comunicarán avances y ajustes para mejorar la respuesta educativa."
+    }
+  ],
+  "baseMeasuresByEducationMeasure": {
+    "apoyo-ordinario": {
+      "actividades": [
+        "Refuerzo sistemático de contenidos esenciales dentro del aula ordinaria."
+      ],
+      "acceso": [
+        "Explicaciones multimodales con ejemplos frecuentes."
+      ],
+      "recursos": [
+        "Uso regular de guías de apoyo y esquemas resumen."
+      ],
+      "agrupamientos": [
+        "Agrupamientos flexibles según tipo de tarea."
+      ],
+      "evaluacion": [
+        "Seguimiento quincenal de indicadores de progreso."
+      ]
+    },
+    "adaptacion-metodologica": {
+      "actividades": [
+        "Ajuste de dificultad y extensión de tareas sin alterar objetivos esenciales."
+      ],
+      "acceso": [
+        "Presentación de la información con apoyos visuales y pasos secuenciados."
+      ],
+      "recursos": [
+        "Plantillas y andamiajes para estructurar respuestas."
+      ],
+      "agrupamientos": [
+        "Combinación de trabajo individual guiado y ayuda entre iguales."
+      ],
+      "evaluacion": [
+        "Diversificacion de instrumentos para recoger evidencias de aprendizaje."
+      ]
+    },
+    "refuerzo-individual": {
+      "actividades": [
+        "Plan individual de tareas breves con objetivos concretos."
+      ],
+      "acceso": [
+        "Reexplicación individual de consignas clave."
+      ],
+      "recursos": [
+        "Material específico de refuerzo vinculado a dificultades detectadas."
+      ],
+      "agrupamientos": [
+        "Sesiones periódicas de trabajo individual en espacio de baja distracción."
+      ],
+      "evaluacion": [
+        "Registro individualizado de avances por criterio."
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+﻿{
+    "situations":  [
+                       {
+                           "id":  "no-promociona",
+                           "label":  "No promociona"
+                       },
+                       {
+                           "id":  "no-supera-areas",
+                           "label":  "No supera áreas del curso anterior"
+                       },
+                       {
+                           "id":  "dificultades",
+                           "label":  "Dificultades de aprendizaje"
+                       },
+                       {
+                           "id":  "neae",
+                           "label":  "NEAE"
+                       }
+                   ]
+}
