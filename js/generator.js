@@ -1,4 +1,4 @@
-import { SECTION_IDS, intersects, toIdSet, unique } from "./utils.js";
+import { SECTION_IDS, intersects, toIdSet, unique } from "./utils.js?v=20260710b";
 
 const SPECIAL_PROFILE_TO_SITUATION = {
   "no-promociona": "no-promociona",
@@ -6,7 +6,17 @@ const SPECIAL_PROFILE_TO_SITUATION = {
   "no-aprueba-trimestre-anterior": "no-supera-areas"
 };
 
-function normalizeSectionText(templateSection, lines) {
+function ensureSentenceEnding(text) {
+  const trimmed = text.trim();
+
+  if (!trimmed) {
+    return "";
+  }
+
+  return /[.!?…]$/.test(trimmed) ? trimmed : `${trimmed}.`;
+}
+
+function buildSectionItems(templateSection, lines) {
   const pieces = [];
 
   if (templateSection.intro) {
@@ -14,14 +24,18 @@ function normalizeSectionText(templateSection, lines) {
   }
 
   if (lines.length > 0) {
-    pieces.push(lines.join(" "));
+    pieces.push(...lines);
   }
 
   if (templateSection.closing) {
     pieces.push(templateSection.closing);
   }
 
-  return pieces.join(" ").trim();
+  return pieces.map(ensureSentenceEnding).filter(Boolean);
+}
+
+function toNumberedList(items) {
+  return items.map((item, index) => `${index + 1}. ${item}`).join("\n\n");
 }
 
 function getTemplateSectionMap(templates) {
@@ -101,8 +115,9 @@ export function generateSections(measuresData, templates, selectedState) {
   return SECTION_IDS.reduce((acc, sectionId) => {
     const templateSection = templateMap[sectionId] ?? { intro: "", closing: "" };
     const allLines = unique(sectionLinesFromSelectedMeasures(measuresData, selectedState.measureIds, sectionId));
+    const sectionItems = buildSectionItems(templateSection, allLines);
 
-    acc[sectionId] = normalizeSectionText(templateSection, allLines);
+    acc[sectionId] = toNumberedList(sectionItems);
     return acc;
   }, {});
 }

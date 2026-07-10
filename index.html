@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PRA Assistant</title>
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css?v=20260710b" />
   </head>
   <body>
     <div class="bg-shape bg-shape-a" aria-hidden="true"></div>
@@ -45,9 +45,58 @@
       </section>
 
       <section class="outputs" aria-labelledby="outputs-title">
+        <article class="card student-card" aria-labelledby="student-data-title">
+          <div class="card-title-row">
+            <h3 id="student-data-title">DATOS DEL ALUMNO</h3>
+          </div>
+
+          <div class="student-grid">
+            <div class="field-group">
+              <label for="studentNameInput">Nombre y apellidos</label>
+              <input id="studentNameInput" type="text" />
+            </div>
+
+            <div class="field-group">
+              <label for="courseSelect">Curso</label>
+              <select id="courseSelect">
+                <option value="1º ESO">1º ESO</option>
+                <option value="2º ESO">2º ESO</option>
+                <option value="3º ESO">3º ESO</option>
+                <option value="4º ESO">4º ESO</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="groupInput">Grupo</label>
+              <input id="groupInput" type="text" />
+            </div>
+
+            <div class="field-group">
+              <label for="subjectInput">Materia</label>
+              <input id="subjectInput" type="text" />
+            </div>
+
+            <div class="field-group">
+              <label for="teacherInput">Docente</label>
+              <input id="teacherInput" type="text" />
+            </div>
+
+            <div class="field-group">
+              <label for="dateInput">Fecha</label>
+              <input id="dateInput" type="date" />
+            </div>
+          </div>
+        </article>
+
         <div class="outputs-header">
           <h2 id="outputs-title">Textos para Séneca</h2>
-          <button id="copyAllBtn" class="btn btn-secondary" type="button">Copiar todo</button>
+          <div class="header-actions">
+            <button id="copyAllBtn" class="btn btn-secondary" type="button">Copiar todo</button>
+            <button id="generatePdfBtn" class="btn btn-secondary" type="button" aria-busy="false">
+              <span data-pdf-loader class="btn-loader" hidden aria-hidden="true"></span>
+              <span data-pdf-label>📄 Generar PDF</span>
+            </button>
+          </div>
         </div>
 
         <article class="card output-card">
@@ -94,6 +143,7 @@
 
     <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-    <script type="module" src="js/app.js"></script>
+    <script src="js/vendor/jspdf.umd.min.js?v=20260710b"></script>
+    <script type="module" src="js/app.js?v=20260710b"></script>
   </body>
 </html>

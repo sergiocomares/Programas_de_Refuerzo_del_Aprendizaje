@@ -6,6 +6,14 @@ export const SECTION_IDS = [
   "evaluacion"
 ];
 
+export const SECTION_TITLES = {
+  actividades: "Tipos de actividades y tareas",
+  acceso: "Formas de acceso a la información",
+  recursos: "Recursos didácticos",
+  agrupamientos: "Agrupamientos, distribución de espacios y tiempos",
+  evaluacion: "Instrumentos de evaluación"
+};
+
 export function unique(values) {
   return [...new Set(values.filter(Boolean))];
 }
@@ -16,6 +24,10 @@ export function toIdSet(values) {
 
 export function intersects(values, selectedSet) {
   return values.some((value) => selectedSet.has(value));
+}
+
+export function getSectionTitle(sectionId) {
+  return SECTION_TITLES[sectionId] ?? sectionId;
 }
 
 export function byCategoryThenText(a, b) {

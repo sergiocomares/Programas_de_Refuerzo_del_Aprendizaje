@@ -1,9 +1,29 @@
 const STORAGE_KEY = "pra-assistant-state";
+const LEGACY_TEACHER_NAME = "Sergio Jodral Estepa";
+
+const EMPTY_STATE = {
+  intensity: "media",
+  profileIds: [],
+  studentInfo: null
+};
 
 export function loadState() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? JSON.parse(raw) : null;
+    if (!raw) {
+      return null;
+    }
+
+    const parsed = { ...EMPTY_STATE, ...JSON.parse(raw) };
+
+    if (parsed.studentInfo?.teacher === LEGACY_TEACHER_NAME) {
+      parsed.studentInfo = {
+        ...parsed.studentInfo,
+        teacher: ""
+      };
+    }
+
+    return parsed;
   } catch {
     return null;
   }

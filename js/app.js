@@ -1,15 +1,21 @@
-import { generateSections, recommendMeasureIds } from "./generator.js";
+import { generateSections, recommendMeasureIds } from "./generator.js?v=20260710b";
 import {
   clearSectionOutputs,
   getAllSectionText,
   getDom,
+  getPersistedState,
   getSectionText,
   getSelectedState,
+  getStudentInfo,
+  hasGeneratedOutputs,
   renderSelectors,
+  renderStudentInfo,
+  setPdfButtonLoading,
   setSectionOutputs,
   showToast
-} from "./ui.js";
-import { clearState, loadState, saveState } from "./storage.js";
+} from "./ui.js?v=20260710b";
+import { generatePDF } from "./pdfGenerator.js?v=20260710b";
+import { clearState, loadState, saveState } from "./storage.js?v=20260710b";
 
 async function loadJson(path) {
   const response = await fetch(path);
@@ -43,7 +49,8 @@ function buildInitialState(catalog, savedState) {
 
   return {
     intensity: safeIntensity,
-    profileIds: safeProfileIds
+    profileIds: safeProfileIds,
+    studentInfo: raw.studentInfo ?? null
   };
 }
 
@@ -61,6 +68,8 @@ async function copyToClipboard(text) {
 }
 
 function attachEvents(dom, measuresData, templatesData) {
+  const persistState = () => saveState(getPersistedState(dom));
+
   dom.generateBtn.addEventListener("click", () => {
     const selected = getSelectedState(dom);
     const selectedMeasureIds = recommendMeasureIds(measuresData, selected, selected.intensity);
@@ -70,7 +79,7 @@ function attachEvents(dom, measuresData, templatesData) {
     });
 
     setSectionOutputs(outputs);
-    saveState(selected);
+    persistState();
     showToast(dom, "Textos generados");
   });
 
@@ -93,6 +102,49 @@ function attachEvents(dom, measuresData, templatesData) {
     const copied = await copyToClipboard(getAllSectionText());
     showToast(dom, copied ? "Todo copiado" : "No hay texto para copiar");
   });
+
+  dom.pdfBtn.addEventListener("click", async () => {
+    if (!hasGeneratedOutputs()) {
+      showToast(dom, "Primero debes generar el PRA");
+      return;
+    }
+
+    setPdfButtonLoading(dom, true);
+
+    try {
+      await generatePDF({
+        studentInfo: getStudentInfo(dom),
+        sections: {
+          actividades: getSectionText("actividades"),
+          acceso: getSectionText("acceso"),
+          recursos: getSectionText("recursos"),
+          agrupamientos: getSectionText("agrupamientos"),
+          evaluacion: getSectionText("evaluacion")
+        }
+      });
+      persistState();
+      showToast(dom, "PDF generado correctamente.");
+    } catch (error) {
+      console.error(error);
+      showToast(dom, "No se pudo generar el PDF");
+    } finally {
+      setPdfButtonLoading(dom, false);
+    }
+  });
+
+  dom.intensitySelect.addEventListener("change", persistState);
+  dom.profilesContainer.addEventListener("change", persistState);
+  [
+    dom.studentNameInput,
+    dom.courseSelect,
+    dom.groupInput,
+    dom.subjectInput,
+    dom.teacherInput,
+    dom.dateInput
+  ].forEach((field) => {
+    field.addEventListener("input", persistState);
+    field.addEventListener("change", persistState);
+  });
 }
 
 async function init() {
@@ -102,6 +154,7 @@ async function init() {
     const catalog = await loadData();
     const state = buildInitialState(catalog, loadState());
     renderSelectors(dom, catalog.profilesData, state);
+    renderStudentInfo(dom, state.studentInfo);
     attachEvents(dom, catalog.measuresData, catalog.templatesData);
   } catch (error) {
     console.error(error);

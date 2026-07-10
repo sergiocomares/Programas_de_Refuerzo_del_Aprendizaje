@@ -2,55 +2,107 @@
     "profiles":  [
                      {
                          "id":  "no-promociona",
-                         "label":  "No promociona"
+                         "label":  "No promociona",
+                         "abreviatura":  "NO PROMOCIONA",
+                         "nombre":  "No promociona",
+                         "descripcion":  "Alumnado que no ha alcanzado los criterios necesarios para promocionar de curso y requiere medidas de refuerzo y seguimiento educativo.",
+                         "icono":  "NP"
                      },
                      {
                          "id":  "pendientes",
-                         "label":  "Tiene pendientes"
+                         "label":  "Tiene pendientes",
+                         "abreviatura":  "PENDIENTES",
+                         "nombre":  "Tiene materias pendientes",
+                         "descripcion":  "Alumnado con asignaturas no superadas de cursos anteriores que precisa apoyo específico para recuperar los aprendizajes pendientes.",
+                         "icono":  "PE"
                      },
                      {
                          "id":  "no-aprueba-trimestre-anterior",
-                         "label":  "No aprueba trimestre anterior"
+                         "label":  "No aprueba trimestre anterior",
+                         "abreviatura":  "TRIMESTRE NO SUPERADO",
+                         "nombre":  "No aprueba el trimestre anterior",
+                         "descripcion":  "Alumnado que no ha superado la evaluación del trimestre previo y necesita ajuste de seguimiento, refuerzo y consolidación.",
+                         "icono":  "TN"
                      },
                      {
                          "id":  "tdah",
-                         "label":  "TDAH"
+                         "label":  "TDAH",
+                         "abreviatura":  "TDAH",
+                         "nombre":  "Trastorno por Déficit de Atención e Hiperactividad",
+                         "descripcion":  "Trastorno del neurodesarrollo caracterizado por dificultades de atención, impulsividad y/o hiperactividad que pueden afectar al aprendizaje y al rendimiento escolar.",
+                         "icono":  "TD"
                      },
                      {
                          "id":  "dislexia",
-                         "label":  "DISLEXIA"
+                         "label":  "DISLEXIA",
+                         "abreviatura":  "DISLEXIA",
+                         "nombre":  "Dislexia",
+                         "descripcion":  "Dificultad específica de aprendizaje que afecta principalmente a la lectura, la precisión lectora y la automatización del reconocimiento de palabras.",
+                         "icono":  "DX"
                      },
                      {
                          "id":  "disortografia",
-                         "label":  "DISORTOGRAFÍA"
+                         "label":  "DISORTOGRAFÍA",
+                         "abreviatura":  "DISORTOGRAFÍA",
+                         "nombre":  "Disortografía",
+                         "descripcion":  "Dificultad específica en la correcta aplicación de las normas ortográficas, que repercute en la expresión escrita del alumnado.",
+                         "icono":  "DO"
                      },
                      {
                          "id":  "discalculia",
-                         "label":  "DISCALCULIA"
+                         "label":  "DISCALCULIA",
+                         "abreviatura":  "DISCALCULIA",
+                         "nombre":  "Discalculia",
+                         "descripcion":  "Dificultad específica del aprendizaje de las matemáticas que afecta al cálculo, al sentido numérico y a la resolución de tareas cuantitativas.",
+                         "icono":  "DC"
                      },
                      {
                          "id":  "disgrafia",
-                         "label":  "DISGRAFÍA"
+                         "label":  "DISGRAFÍA",
+                         "abreviatura":  "DISGRAFÍA",
+                         "nombre":  "Disgrafía",
+                         "descripcion":  "Dificultad en la producción escrita vinculada a la grafomotricidad, la legibilidad o la organización del trazo.",
+                         "icono":  "DG"
                      },
                      {
                          "id":  "tea",
-                         "label":  "TEA"
+                         "label":  "TEA",
+                         "abreviatura":  "TEA",
+                         "nombre":  "Trastorno del Espectro Autista",
+                         "descripcion":  "Condición del neurodesarrollo que puede implicar diferencias en la comunicación social, la flexibilidad conductual y el procesamiento sensorial.",
+                         "icono":  "TE"
                      },
                      {
                          "id":  "tel",
-                         "label":  "TEL"
+                         "label":  "TEL",
+                         "abreviatura":  "TEL",
+                         "nombre":  "Trastorno Específico del Lenguaje",
+                         "descripcion":  "Dificultad persistente en la adquisición y desarrollo del lenguaje oral que interfiere en la comunicación y en el aprendizaje escolar.",
+                         "icono":  "TL"
                      },
                      {
                          "id":  "disc-int-leve",
-                         "label":  "DISC INT LEVE"
+                         "label":  "DISC INT LEVE",
+                         "abreviatura":  "DISC INT LEVE",
+                         "nombre":  "Discapacidad Intelectual Leve",
+                         "descripcion":  "Alumnado que presenta limitaciones significativas en el funcionamiento intelectual y en la conducta adaptativa, requiriendo apoyos educativos para alcanzar los objetivos curriculares.",
+                         "icono":  "DI"
                      },
                      {
                          "id":  "int-limite",
-                         "label":  "INT LÍMITE"
+                         "label":  "INT LÍMITE",
+                         "abreviatura":  "INT LÍMITE",
+                         "nombre":  "Inteligencia Límite",
+                         "descripcion":  "Alumnado con funcionamiento intelectual situado en el límite inferior de la media, que puede requerir apoyos para sostener el progreso curricular.",
+                         "icono":  "IL"
                      },
                      {
                          "id":  "alt-cap",
-                         "label":  "ALT CAP"
+                         "label":  "ALT CAP",
+                         "abreviatura":  "ALT CAP",
+                         "nombre":  "Altas Capacidades",
+                         "descripcion":  "Alumnado con alta capacidad intelectual que puede necesitar medidas de ampliación, enriquecimiento y mayor reto cognitivo.",
+                         "icono":  "AC"
                      }
                  ]
 }
